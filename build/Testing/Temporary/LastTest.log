@@ -1,0 +1,84 @@
+Start testing: May 13 09:03 대한민국 표준시
+----------------------------------------------------------
+1/3 Testing: PersonTest.GetName
+1/3 Test: PersonTest.GetName
+Command: "C:/DEV/PersonTDD-Cpp_11/build/person_test.exe" "--gtest_filter=PersonTest.GetName" "--gtest_also_run_disabled_tests"
+Directory: C:/DEV/PersonTDD-Cpp_11/build
+"PersonTest.GetName" start time: May 13 09:03 대한민국 표준시
+Output:
+----------------------------------------------------------
+Running main() from C:\DEV\PersonTDD-Cpp_11\googletest-1.16.0\googletest\src\gtest_main.cc
+Note: Google Test filter = PersonTest.GetName
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PersonTest
+[ RUN      ] PersonTest.GetName
+[       OK ] PersonTest.GetName (0 ms)
+[----------] 1 test from PersonTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"PersonTest.GetName" end time: May 13 09:03 대한민국 표준시
+"PersonTest.GetName" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/3 Testing: PersonTest.SetName
+2/3 Test: PersonTest.SetName
+Command: "C:/DEV/PersonTDD-Cpp_11/build/person_test.exe" "--gtest_filter=PersonTest.SetName" "--gtest_also_run_disabled_tests"
+Directory: C:/DEV/PersonTDD-Cpp_11/build
+"PersonTest.SetName" start time: May 13 09:03 대한민국 표준시
+Output:
+----------------------------------------------------------
+Running main() from C:\DEV\PersonTDD-Cpp_11\googletest-1.16.0\googletest\src\gtest_main.cc
+Note: Google Test filter = PersonTest.SetName
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PersonTest
+[ RUN      ] PersonTest.SetName
+[       OK ] PersonTest.SetName (0 ms)
+[----------] 1 test from PersonTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"PersonTest.SetName" end time: May 13 09:03 대한민국 표준시
+"PersonTest.SetName" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/3 Testing: PersonTest.NullNameThrows
+3/3 Test: PersonTest.NullNameThrows
+Command: "C:/DEV/PersonTDD-Cpp_11/build/person_test.exe" "--gtest_filter=PersonTest.NullNameThrows" "--gtest_also_run_disabled_tests"
+Directory: C:/DEV/PersonTDD-Cpp_11/build
+"PersonTest.NullNameThrows" start time: May 13 09:03 대한민국 표준시
+Output:
+----------------------------------------------------------
+Running main() from C:\DEV\PersonTDD-Cpp_11\googletest-1.16.0\googletest\src\gtest_main.cc
+Note: Google Test filter = PersonTest.NullNameThrows
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PersonTest
+[ RUN      ] PersonTest.NullNameThrows
+[       OK ] PersonTest.NullNameThrows (0 ms)
+[----------] 1 test from PersonTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"PersonTest.NullNameThrows" end time: May 13 09:03 대한민국 표준시
+"PersonTest.NullNameThrows" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: May 13 09:03 대한민국 표준시

@@ -1,0 +1,7 @@
+add_test([=[PersonTest.GetName]=]  C:/DEV/PersonTDD-Cpp_11/build/person_test.exe [==[--gtest_filter=PersonTest.GetName]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[PersonTest.GetName]=]  PROPERTIES DEF_SOURCE_LINE [==[C:\DEV\PersonTDD-Cpp_11\test\person_test.cpp:12]==] WORKING_DIRECTORY C:/DEV/PersonTDD-Cpp_11/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[PersonTest.SetName]=]  C:/DEV/PersonTDD-Cpp_11/build/person_test.exe [==[--gtest_filter=PersonTest.SetName]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[PersonTest.SetName]=]  PROPERTIES DEF_SOURCE_LINE [==[C:\DEV\PersonTDD-Cpp_11\test\person_test.cpp:14]==] WORKING_DIRECTORY C:/DEV/PersonTDD-Cpp_11/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[PersonTest.NullNameThrows]=]  C:/DEV/PersonTDD-Cpp_11/build/person_test.exe [==[--gtest_filter=PersonTest.NullNameThrows]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[PersonTest.NullNameThrows]=]  PROPERTIES DEF_SOURCE_LINE [==[C:\DEV\PersonTDD-Cpp_11\test\person_test.cpp:19]==] WORKING_DIRECTORY C:/DEV/PersonTDD-Cpp_11/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  person_test_TESTS PersonTest.GetName PersonTest.SetName PersonTest.NullNameThrows)

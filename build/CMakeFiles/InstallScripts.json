@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/DEV/PersonTDD-Cpp_11/build/cmake_install.cmake",
+		"C:/DEV/PersonTDD-Cpp_11/build/googletest-1.16.0/cmake_install.cmake",
+		"C:/DEV/PersonTDD-Cpp_11/build/googletest-1.16.0/googlemock/cmake_install.cmake",
+		"C:/DEV/PersonTDD-Cpp_11/build/googletest-1.16.0/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,27 @@
+{
+  "tests": 3,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "PersonTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "GetName",
+          "file": "C:\\DEV\\PersonTDD-Cpp_11\\test\\person_test.cpp",
+          "line": 12
+        },
+        {
+          "name": "SetName",
+          "file": "C:\\DEV\\PersonTDD-Cpp_11\\test\\person_test.cpp",
+          "line": 14
+        },
+        {
+          "name": "NullNameThrows",
+          "file": "C:\\DEV\\PersonTDD-Cpp_11\\test\\person_test.cpp",
+          "line": 19
+        }
+      ]
+    }
+  ]
+}
